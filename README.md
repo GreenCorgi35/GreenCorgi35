@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hey folks, I'm GreenCorgi35 🛰️
 
-<!--
-**GreenCorgi35/GreenCorgi35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer who is into self-hosting and painting
 
-Here are some ideas to get you started:
+I'm a AI engineer. There is no place like ~.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Right now
+
+- 🧪 Exploring Linux
+- 📚 Learning Dart and Go
+
+## Things I build with
+
+- `Swift`
+- `TypeScript & Next.js`
+- `Go`
+- `JavaScript`
+- `JavaScript & React`
+- `Python, Go & Rust`
+- `TypeScript & React`
+
+## Off-screen
+
+- Big on tabletop RPGs
+- Happiest with a coffee and a blank page
+
+## Off the clock
+
+- ⚡ I have rewritten this README more than once.
+
+## Languages
+
+- Native Bulgarian, fluent Vietnamese
+
+_Have a good one!_
